@@ -854,7 +854,8 @@ footer::before{color:rgba(59,33,69,.05)}
 @media (max-width:760px){
   .hero-cta .book-stack{width:100%;align-items:center}
   .hero-cta .book-stack .btn{width:100%}
-  .nav-links .btn[data-book]::before{display:block}
+  .nav-links .btn[data-book]{display:inline-flex;align-items:center;justify-content:center;gap:10px}
+  .nav-links .btn[data-book]::before{display:inline-block}
   .nav-email{display:list-item;width:100%;max-width:320px;text-align:center}
   .nav-links a.book-email{display:inline-block;width:auto;min-height:0 !important;border:none !important;border-bottom:1px solid var(--line-gold) !important;border-radius:0 !important;background:transparent !important;padding:2px 0 3px !important;margin:2px auto 0;font-size:13px !important;letter-spacing:.12em;color:var(--plum)}
   .svc-row .book-stack{align-items:flex-start}
